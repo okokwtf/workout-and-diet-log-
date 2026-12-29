@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#09090b"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#27272a" stroke-width="8"/>
+  <!-- Minimalist dumbbell + pulse bolt -->
+  <g fill="none" stroke="#10b981" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="146" y1="256" x2="366" y2="256"/>
+    <rect x="96" y="176" width="42" height="160" rx="14" fill="#10b981"/>
+    <rect x="374" y="176" width="42" height="160" rx="14" fill="#10b981"/>
+    <rect x="60" y="206" width="28" height="100" rx="10" fill="#059669" stroke="none"/>
+    <rect x="424" y="206" width="28" height="100" rx="10" fill="#059669" stroke="none"/>
+  </g>
+</svg>
